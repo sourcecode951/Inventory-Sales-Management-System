@@ -1,0 +1,11 @@
+customer_id,customer_name,phone,email,city,customer_type
+C001,Rajesh Kumar,9876543210,rajesh@gmail.com,Mumbai,Regular
+C002,Priya Sharma,9876543211,priya@yahoo.com,Delhi,Premium
+C003,Amit Singh,9876543212,amit@outlook.com,Bangalore,Wholesale
+C004,Sneha Patel,9876543213,sneha@gmail.com,Chennai,Regular
+C005,Vikram Reddy,9876543214,vikram@yahoo.com,Hyderabad,Premium
+C006,Anita Desai,9876543215,anita@gmail.com,Pune,Regular
+C007,Rahul Verma,9876543216,rahul@outlook.com,Kolkata,Wholesale
+C008,Neha Gupta,9876543217,neha@yahoo.com,Ahmedabad,Regular
+C009,Sanjay Joshi,9876543218,sanjay@gmail.com,Jaipur,Premium
+C010,Deepa Nair,9876543219,deepa@outlook.com,Lucknow,Regular
