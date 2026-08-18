@@ -7,3 +7,5 @@ class Supplier:
     
     def __str__(self):
         return f"{self.supplier_id}: {self.supplier_name}"
+
+

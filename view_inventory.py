@@ -4,12 +4,12 @@ import os
 
 sys.path.append(os.path.abspath(os.path.dirname(__file__)))
 from models.product import Product
-from config import DB_PATH   # ✅ Import from config
+from config import DB_PATH   
 
 def view_all_products():
     conn = None
     try:
-        conn = sqlite3.connect(DB_PATH)   # ✅ Use DB_PATH
+        conn = sqlite3.connect(DB_PATH)   
         cursor = conn.cursor()
         cursor.execute("SELECT * FROM products")
         rows = cursor.fetchall()

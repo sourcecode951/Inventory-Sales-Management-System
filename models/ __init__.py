@@ -7,3 +7,4 @@ from .purchase import Purchase
 from .purchase_items import PurchaseItem
 
 __all__ = ['Product', 'Customer', 'Supplier', 'Sale', 'SaleItem', 'Purchase', 'PurchaseItem']
+
